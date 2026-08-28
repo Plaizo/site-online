@@ -18,7 +18,7 @@ function desenharEixos(){
 
     ctx.beginPath();
     ctx.moveTo(origemX, origemY);
-    ctx.lineTo(1750, origemY);
+    ctx.lineTo(1751, origemY);
     ctx.stroke();
 
 }
