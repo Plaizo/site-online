@@ -3,7 +3,7 @@ const ctx = canvas.getContext("2d");
 
 let fase = 1;
 
-const origemX = 150;
+const origemX = 151;
 const origemY = 800;
 
 function desenharEixos(){
